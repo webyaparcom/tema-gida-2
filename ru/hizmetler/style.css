@@ -453,7 +453,7 @@
   .f0000-alt-dev-liste-bag:hover { color: color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318)); text-decoration: underline; text-underline-offset: 4px; }
   .f0000-alt-dev-liste-bag[aria-current="page"] { color: color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318)); font-weight: 700; }
   .f0000-alt-dev-liste-logo { display: inline-flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; }
-  .f0000-alt-dev-liste-logo img { width: auto; max-height: 48px; }
+  .f0000-alt-dev-liste-logo img { width: auto; height: auto; max-height: 48px; object-fit: contain; flex-shrink: 0; }
   .f0000-alt-dev-liste-ad { font-family: var(--mx-font-heading, inherit); font-size: 1.4rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
   .f0000-alt-dev-liste-bbaslik { margin-block-end: 14px; color: color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318)); font-size: 0.8rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
   .f0000-alt-dev-liste-sayfalar, .f0000-alt-dev-liste-baglantilar, .f0000-alt-dev-liste-iletisim, .f0000-alt-dev-liste-yasal { display: grid; gap: 9px; }
