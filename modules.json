@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1897,10 +1897,10 @@
           "ru": "Кухня Антепа, коробка за коробкой"
         },
         "metin": {
-          "tr": "Fıstık ezmesinden pekmeze sekiz ürün; toptan, otel-restoran ve özel etiket. Ham maddeyi mevsiminde alırız; çizelgede hangisinin bu ay geldiğini görün. Firma, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "Eight products from pistachio paste to molasses; wholesale, hotels, restaurants and private label. We buy raw materials in season; the chart shows which arrive this month. The company, product records and figures are fictional (DEMO).",
-          "ar": "ثمانية منتجات من معجون الفستق إلى الدبس؛ للجملة والفنادق والمطاعم والعلامات الخاصة. نشتري المواد الخام في موسمها؛ ويُظهر الجدول ما يصل هذا الشهر. الشركة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Acht Produkte von der Pistaziencreme bis zum Pekmez; Großhandel, Hotels und Restaurants sowie Eigenmarken. Wir kaufen den Rohstoff zur Saison ein; sehen Sie in der Tabelle, was diesen Monat eintrifft. Firma, Produktdaten und Zahlen sind fiktiv (DEMO).",
+          "tr": "Fıstık ezmesinden pekmeze sekiz ürün; toptan, otel-restoran ve özel etiket. Ham maddeyi mevsiminde alırız; çizelgede hangisinin bu ay geldiğini görün. Firma, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "Eight products from pistachio paste to molasses; wholesale, hotels, restaurants and private label. We buy raw materials in season; the chart shows which arrive this month. The company, product records and figures are fictional.",
+          "ar": "ثمانية منتجات من معجون الفستق إلى الدبس؛ للجملة والفنادق والمطاعم والعلامات الخاصة. نشتري المواد الخام في موسمها؛ ويُظهر الجدول ما يصل هذا الشهر. الشركة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Acht Produkte von der Pistaziencreme bis zum Pekmez; Großhandel, Hotels und Restaurants sowie Eigenmarken. Wir kaufen den Rohstoff zur Saison ein; sehen Sie in der Tabelle, was diesen Monat eintrifft. Firma, Produktdaten und Zahlen sind fiktiv.",
           "ru": "Восемь продуктов от фисташковой пасты до пекмеза; опт, отели и рестораны, частные марки. Сырьё закупаем в сезон; в таблице видно, что поступает в этом месяце. Компания, записи о продуктах и цифры вымышленные (ДЕМО)."
         },
         "img": "/img/gida-urun-fistik-2.webp",
@@ -2115,10 +2115,10 @@
           "ru": "Вес года"
         },
         "metin": {
-          "tr": "Ürüne dokunun; kantar o yılın tartımını gösterir. Firma, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "Tap a product to see that year’s weighing. The company, product records and figures are fictional (DEMO).",
-          "ar": "المس منتجًا ليعرض الميزان وزن ذلك العام. الشركة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Tippen Sie auf das Produkt; die Waage zeigt die Einwaage des jeweiligen Jahres. Firma, Produktdaten und Zahlen sind fiktiv (DEMO).",
+          "tr": "Ürüne dokunun; kantar o yılın tartımını gösterir. Firma, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "Tap a product to see that year’s weighing. The company, product records and figures are fictional.",
+          "ar": "المس منتجًا ليعرض الميزان وزن ذلك العام. الشركة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Tippen Sie auf das Produkt; die Waage zeigt die Einwaage des jeweiligen Jahres. Firma, Produktdaten und Zahlen sind fiktiv.",
           "ru": "Нажмите на продукт; весы покажут взвешивание того года. Компания, записи о продуктах и цифры вымышленные (ДЕМО)."
         },
         "bg": "var(--mx-site-surface, #f6f7f9)",
@@ -2141,11 +2141,11 @@
           "ru": "Вес года"
         },
         "description": {
-          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The company, product records and figures are fictional (DEMO).",
-          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv (DEMO).",
-          "ru": "Компания, записи о продуктах и цифры являются вымышленными (DEMO)."
+          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The company, product records and figures are fictional.",
+          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv.",
+          "ru": "Компания, записи о продуктах и цифры являются вымышленными."
         }
       },
       "data": [
@@ -2302,11 +2302,11 @@
           "ru": "Четыре билета, вырезаемые для каждой партии"
         },
         "metin": {
-          "tr": "Bir parti bu dört kontrolden geçmeden yola çıkmaz. Firma, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "No batch leaves before passing these four checks. The company, product records and figures are fictional (DEMO).",
-          "ar": "لا تغادر أي دفعة قبل اجتياز هذه الفحوص الأربعة. الشركة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Keine Charge verlässt das Haus, ohne diese vier Kontrollen zu bestehen. Firma, Produktaufzeichnungen und Zahlen sind fiktiv (DEMO).",
-          "ru": "Ни одна партия не уходит, не пройдя эти четыре проверки. Компания, записи о продуктах и цифры вымышленные (DEMO)."
+          "tr": "Bir parti bu dört kontrolden geçmeden yola çıkmaz. Firma, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "No batch leaves before passing these four checks. The company, product records and figures are fictional.",
+          "ar": "لا تغادر أي دفعة قبل اجتياز هذه الفحوص الأربعة. الشركة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Keine Charge verlässt das Haus, ohne diese vier Kontrollen zu bestehen. Firma, Produktaufzeichnungen und Zahlen sind fiktiv.",
+          "ru": "Ни одна партия не уходит, не пройдя эти четыре проверки. Компания, записи о продуктах и цифры вымышленные."
         },
         "bg": "var(--mx-site-text, #111318)",
         "text": "var(--mx-site-bg, #ffffff)",
@@ -2335,11 +2335,11 @@
           "ru": "Четыре билета, вырезаемые для каждой партии"
         },
         "description": {
-          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The company, product records and figures are fictional (DEMO).",
-          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv (DEMO).",
-          "ru": "Компания, записи о продуктах и цифры являются вымышленными (DEMO)."
+          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The company, product records and figures are fictional.",
+          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv.",
+          "ru": "Компания, записи о продуктах и цифры являются вымышленными."
         }
       },
       "data": [
@@ -2522,11 +2522,11 @@
           "ru": "На полках и на кухнях"
         },
         "description": {
-          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The company, product records and figures are fictional (DEMO).",
-          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv (DEMO).",
-          "ru": "Компания, записи о продуктах и цифры являются вымышленными (DEMO)."
+          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The company, product records and figures are fictional.",
+          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv.",
+          "ru": "Компания, записи о продуктах и цифры являются вымышленными."
         }
       },
       "data": [
@@ -2735,7 +2735,7 @@
           "ru": "Sofrana Antep"
         },
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -2877,10 +2877,10 @@
           "ru": "Восемь товаров, открытые этикетки"
         },
         "metin": {
-          "tr": "Bir ürüne dokunun; etiket bilgileri satırın altında açılır. Fiyatlar adede göre teklifle verilir. Firma, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "Tap a product to open its label details below the row. Prices are quoted by quantity. The company, product records and figures are fictional (DEMO).",
-          "ar": "المس منتجًا لتظهر بيانات بطاقته أسفل الصف. تُقدَّم الأسعار حسب الكمية. الشركة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Tippen Sie auf ein Produkt; die Etikettenangaben klappen unter der Zeile auf. Preise werden je nach Menge per Angebot genannt. Firma, Produkteinträge und Zahlen sind fiktiv (DEMO).",
+          "tr": "Bir ürüne dokunun; etiket bilgileri satırın altında açılır. Fiyatlar adede göre teklifle verilir. Firma, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "Tap a product to open its label details below the row. Prices are quoted by quantity. The company, product records and figures are fictional.",
+          "ar": "المس منتجًا لتظهر بيانات بطاقته أسفل الصف. تُقدَّم الأسعار حسب الكمية. الشركة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Tippen Sie auf ein Produkt; die Etikettenangaben klappen unter der Zeile auf. Preise werden je nach Menge per Angebot genannt. Firma, Produkteinträge und Zahlen sind fiktiv.",
           "ru": "Коснитесь товара; данные этикетки раскроются под строкой. Цены сообщаются в предложении в зависимости от количества. Компания, записи о товарах и цифры вымышленные (ДЕМО)."
         },
         "img": "",
@@ -2944,11 +2944,11 @@
           "ru": "Восемь товаров, открытые этикетки"
         },
         "description": {
-          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The company, product records and figures are fictional (DEMO).",
-          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv (DEMO).",
-          "ru": "Компания, записи о продуктах и цифры являются вымышленными (DEMO)."
+          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The company, product records and figures are fictional.",
+          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv.",
+          "ru": "Компания, записи о продуктах и цифры являются вымышленными."
         },
         "name2": {
           "tr": "Açık etiket",
@@ -2958,11 +2958,11 @@
           "ru": "Открытая этикетка"
         },
         "spot2": {
-          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The company, product records and figures are fictional (DEMO).",
-          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv (DEMO).",
-          "ru": "Компания, записи о продуктах и цифры являются вымышленными (DEMO)."
+          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The company, product records and figures are fictional.",
+          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv.",
+          "ru": "Компания, записи о продуктах и цифры являются вымышленными."
         },
         "icon2": "label",
         "name3": {
@@ -2973,11 +2973,11 @@
           "ru": "Учёт партии"
         },
         "spot3": {
-          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The company, product records and figures are fictional (DEMO).",
-          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv (DEMO).",
-          "ru": "Компания, записи о продуктах и цифры являются вымышленными (DEMO)."
+          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The company, product records and figures are fictional.",
+          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv.",
+          "ru": "Компания, записи о продуктах и цифры являются вымышленными."
         },
         "icon3": "inventory"
       },
@@ -3353,11 +3353,11 @@
           "ru": "Какой продукт и когда поступает из новой партии?"
         },
         "metin": {
-          "tr": "Siparişinizi yeni partiye denk getirmek için takvime bakın; şerit üretim aylarını gösterir. Firma, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "Check the calendar to time your order with a new batch; the band shows production months. The company, product records and figures are fictional (DEMO).",
-          "ar": "راجع التقويم لتوافق طلبك مع دفعة جديدة؛ يُظهر الشريط أشهر الإنتاج. الشركة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Schauen Sie in den Kalender, um Ihre Bestellung auf die neue Charge abzustimmen; der Streifen zeigt die Produktionsmonate. Firma, Produktaufzeichnungen und Zahlen sind fiktiv (DEMO).",
-          "ru": "Загляните в календарь, чтобы совместить заказ с новой партией; полоса показывает месяцы производства. Компания, записи о продуктах и цифры вымышленные (DEMO)."
+          "tr": "Siparişinizi yeni partiye denk getirmek için takvime bakın; şerit üretim aylarını gösterir. Firma, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "Check the calendar to time your order with a new batch; the band shows production months. The company, product records and figures are fictional.",
+          "ar": "راجع التقويم لتوافق طلبك مع دفعة جديدة؛ يُظهر الشريط أشهر الإنتاج. الشركة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Schauen Sie in den Kalender, um Ihre Bestellung auf die neue Charge abzustimmen; der Streifen zeigt die Produktionsmonate. Firma, Produktaufzeichnungen und Zahlen sind fiktiv.",
+          "ru": "Загляните в календарь, чтобы совместить заказ с новой партией; полоса показывает месяцы производства. Компания, записи о продуктах и цифры вымышленные."
         },
         "btn1Text": {
           "tr": "Teklif iste",
@@ -3379,11 +3379,11 @@
         "alt": "",
         "ikon": "calendar_month",
         "not": {
-          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The company, product records and figures are fictional (DEMO).",
-          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv (DEMO).",
-          "ru": "Компания, записи о продуктах и цифры являются вымышленными (DEMO)."
+          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The company, product records and figures are fictional.",
+          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv.",
+          "ru": "Компания, записи о продуктах и цифры являются вымышленными."
         },
         "number": "903420846464",
         "numberText": "+90 342 084 64 64",
@@ -3471,11 +3471,11 @@
           "ru": "Каталог товаров"
         },
         "description": {
-          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The company, product records and figures are fictional (DEMO).",
-          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv (DEMO).",
-          "ru": "Компания, записи о продуктах и цифры являются вымышленными (DEMO)."
+          "tr": "Firma, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The company, product records and figures are fictional.",
+          "ar": "الشركة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Firma, Produktregistrierungen und Zahlen sind fiktiv.",
+          "ru": "Компания, записи о продуктах и цифры являются вымышленными."
         }
       },
       "data": [
@@ -3608,7 +3608,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Gaziantep’te fıstık ezmesi, pekmez, reçel, baklava, bal ve zeytinyağı üreten kurgusal demo firma. İşletme kayıt no: TR-27-K-DEMO",
+          "tr": "Gaziantep’te fıstık ezmesi, pekmez, reçel, baklava, bal ve zeytinyağı üreten. İşletme kayıt no: TR-27-K-DEMO",
           "en": "A fictional demo producer of pistachio paste, molasses, jam, baklava, honey and olive oil in Gaziantep. Business registration no: TR-27-K-DEMO",
           "ar": "شركة تجريبية افتراضية تنتج معجون الفستق والدبس والمربى والبقلاوة والعسل وزيت الزيتون في غازي عنتاب. رقم تسجيل المنشأة: TR-27-K-DEMO",
           "de": "Fiktives Demo-Unternehmen in Gaziantep, das Pistazienpaste, Melasse, Marmelade, Baklava, Honig und Olivenöl herstellt. Handelsregisternr.: TR-27-K-DEMO",
@@ -3707,7 +3707,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -3836,11 +3836,11 @@
           "ru": "Шесть этапов от заказа до вашей двери"
         },
         "metin": {
-          "tr": "Kaydırdıkça kamyon ilerler; süreler tipik bir koli siparişi içindir. Firma, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The truck moves as you scroll; times are for a typical case order. The company, product records and figures are fictional (DEMO).",
-          "ar": "تتقدّم الشاحنة أثناء التمرير؛ والأزمنة لطلب صناديق نموذجي. الشركة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Der Lkw bewegt sich beim Scrollen; Zeiten gelten für eine typische Kartonsendung. Firma, Produktangaben und Zahlen sind fiktiv (DEMO).",
-          "ru": "Грузовик движется при прокрутке; времена указаны для типичного заказа коробки. Компания, записи о продуктах и цифры вымышлены (DEMO)."
+          "tr": "Kaydırdıkça kamyon ilerler; süreler tipik bir koli siparişi içindir. Firma, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The truck moves as you scroll; times are for a typical case order. The company, product records and figures are fictional.",
+          "ar": "تتقدّم الشاحنة أثناء التمرير؛ والأزمنة لطلب صناديق نموذجي. الشركة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Der Lkw bewegt sich beim Scrollen; Zeiten gelten für eine typische Kartonsendung. Firma, Produktangaben und Zahlen sind fiktiv.",
+          "ru": "Грузовик движется при прокрутке; времена указаны для типичного заказа коробки. Компания, записи о продуктах и цифры вымышлены."
         },
         "bg": "var(--mx-site-surface, #f6f7f9)",
         "text": "var(--mx-site-text, #111318)",
